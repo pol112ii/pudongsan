@@ -1,0 +1,11 @@
+{
+  "service_key": "여기에 공공데이터포털에서 발급받은 인증키를 붙여넣으세요",
+  "regions": ["서울", "경기", "인천"],
+  "kinds": ["APT", "무순위", "오피스텔"],
+  "since_days": 120,
+  "include_closed": false,
+  "fetch_house_types": true,
+  "keyword": "",
+  "open_after": true,
+  "max_records": 3000
+}

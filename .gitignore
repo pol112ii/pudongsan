@@ -1,0 +1,21 @@
+# 실행하면서 생기는 것들
+청약결과/
+설정.json
+*.log
+
+# 파이썬
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller 빌드 산출물
+build/
+dist/
+
+# 편집기 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
